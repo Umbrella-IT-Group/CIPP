@@ -29,6 +29,8 @@ Thirteen pull requests, mostly for Microsoft Defender. All rebased on 28 Decembe
 | 12 | [1931](https://github.com/CyberDrain/CIPP/pull/1931) | Defender web content filtering: page and baseline | Uses the Defender portal's undocumented back end |
 | 13 | [1917](https://github.com/CyberDrain/CIPP/pull/1917) | Defender indicator templates and their baseline | Last, because of the generated files. Tenants on Defender for Endpoint Plan 1 start being collected |
 
+[1960](https://github.com/CyberDrain/CIPP/pull/1960) is also open, separate from these: a three-line fix that can merge at any time.
+
 Every new baseline and alert does nothing until somebody adds it. Only 1924 asks for a new permission.
 
 ## How this was checked
